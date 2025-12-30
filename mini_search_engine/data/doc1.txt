@@ -1,0 +1,2 @@
+Python is a powerful programming language.
+Search engines index text to find results.

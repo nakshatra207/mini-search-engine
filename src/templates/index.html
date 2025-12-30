@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Search Engine</title>
+    <style>
+        body {
+            background: #111;
+            color: #00ff99;
+            font-family: monospace;
+            padding: 40px;
+        }
+        input, button {
+            padding: 8px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🔍 Mini Web Search Engine</h1>
+
+<form method="POST">
+    <input type="text" name="query" placeholder="Search..." required>
+    <button type="submit">Search</button>
+</form>
+
+{% if query %}
+<h3>Results for "{{ query }}"</h3>
+<ul>
+{% for r in results %}
+    <li>{{ r }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+
+</body>
+</html>

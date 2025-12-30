@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Search Engine</title>
+    <style>
+        body { background:#111; color:white; font-family:Arial; padding:30px; }
+        input { width:70%; padding:14px; font-size:18px; }
+        button { padding:14px; font-size:18px; }
+        .result { margin:20px 0; }
+        h3 { color:#4ea1ff; }
+    </style>
+</head>
+<body>
+
+<h1>🔍 Mini Search Engine</h1>
+
+<form method="POST">
+    <input name="q" placeholder="Search anything..." required>
+    <button>Search</button>
+</form>
+
+{% for r in results %}
+<div class="result">
+    <h3>{{ r.title }}</h3>
+    <p>{{ r.snippet | safe }}</p>
+</div>
+{% endfor %}
+
+</body>
+</html>
